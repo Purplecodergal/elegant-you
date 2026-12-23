@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+
+# Runtime data & logs
+server/data/*.json
+server/data/*.tmp
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
